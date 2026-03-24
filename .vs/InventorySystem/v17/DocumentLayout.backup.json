@@ -1,0 +1,242 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\code\\C# 2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\services\\shipstockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\services\\shipstockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\common\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\common\\exceptions\\notfoundexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{79A0980A-BF9A-46AF-A358-3FB00279D760}|Inventory.Domain\\Inventory.Domain.csproj|d:\\code\\c# 2\\inventory.domain\\entities\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{79A0980A-BF9A-46AF-A358-3FB00279D760}|Inventory.Domain\\Inventory.Domain.csproj|solutionrelative:inventory.domain\\entities\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\services\\receivestockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\services\\receivestockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\common\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\common\\interfaces\\iproductrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\common\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\common\\interfaces\\iunitofwork.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\common\\interfaces\\imovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\common\\interfaces\\imovementrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\common\\interfaces\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\common\\interfaces\\iinventoryrepository.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\services\\transferstockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\services\\transferstockservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\common\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\common\\exceptions\\validationexception.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\dtos\\inventorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\dtos\\inventorydto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\dtos\\movementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\dtos\\movementdto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|d:\\code\\c# 2\\inventory.application\\inventory.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|",
+      "RelativeMoniker": "D:0:0:{FAD8E701-2142-4418-8060-795354493307}|Inventory.Application\\Inventory.Application.csproj|solutionrelative:inventory.application\\inventory.application.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 6,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:129:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:130:0:{116d2292-e37d-41cd-a077-ebacac4c8cc4}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventoryItem.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Domain\\Entities\\InventoryItem.cs",
+              "RelativeDocumentMoniker": "Inventory.Domain\\Entities\\InventoryItem.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Domain\\Entities\\InventoryItem.cs",
+              "RelativeToolTip": "Inventory.Domain\\Entities\\InventoryItem.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAAwAwAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-12T13:18:52.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ReceiveStockService.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Services\\ReceiveStockService.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Services\\ReceiveStockService.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Services\\ReceiveStockService.cs",
+              "RelativeToolTip": "Inventory.Application\\Services\\ReceiveStockService.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAAxwCwAAAANAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:47:57.5Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TransferStockService.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Services\\TransferStockService.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Services\\TransferStockService.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Services\\TransferStockService.cs",
+              "RelativeToolTip": "Inventory.Application\\Services\\TransferStockService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:47:22.884Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ShipStockService.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Services\\ShipStockService.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Services\\ShipStockService.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Services\\ShipStockService.cs",
+              "RelativeToolTip": "Inventory.Application\\Services\\ShipStockService.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAYAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:47:13.458Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "IMovementRepository.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Common\\Interfaces\\IMovementRepository.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Common\\Interfaces\\IMovementRepository.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Common\\Interfaces\\IMovementRepository.cs",
+              "RelativeToolTip": "Inventory.Application\\Common\\Interfaces\\IMovementRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:46:47.93Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IProductRepository.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Common\\Interfaces\\IProductRepository.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Common\\Interfaces\\IProductRepository.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Common\\Interfaces\\IProductRepository.cs",
+              "RelativeToolTip": "Inventory.Application\\Common\\Interfaces\\IProductRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:46:31.776Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "IUnitOfWork.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Common\\Interfaces\\IUnitOfWork.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Common\\Interfaces\\IUnitOfWork.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Common\\Interfaces\\IUnitOfWork.cs",
+              "RelativeToolTip": "Inventory.Application\\Common\\Interfaces\\IUnitOfWork.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:46:10.78Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IInventoryRepository.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Common\\Interfaces\\IInventoryRepository.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Common\\Interfaces\\IInventoryRepository.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Common\\Interfaces\\IInventoryRepository.cs",
+              "RelativeToolTip": "Inventory.Application\\Common\\Interfaces\\IInventoryRepository.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAAtAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:45:56.01Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ValidationException.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Common\\Exceptions\\ValidationException.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Common\\Exceptions\\ValidationException.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Common\\Exceptions\\ValidationException.cs",
+              "RelativeToolTip": "Inventory.Application\\Common\\Exceptions\\ValidationException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:45:10.109Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "NotFoundException.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "RelativeToolTip": "Inventory.Application\\Common\\Exceptions\\NotFoundException.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:45:01.2Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "InventoryDto.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\DTOs\\InventoryDto.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\DTOs\\InventoryDto.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\DTOs\\InventoryDto.cs",
+              "RelativeToolTip": "Inventory.Application\\DTOs\\InventoryDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:44:18.156Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "MovementDto.cs",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\DTOs\\MovementDto.cs",
+              "RelativeDocumentMoniker": "Inventory.Application\\DTOs\\MovementDto.cs",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\DTOs\\MovementDto.cs",
+              "RelativeToolTip": "Inventory.Application\\DTOs\\MovementDto.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-11T16:44:05.424Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Inventory.Application.csproj",
+              "DocumentMoniker": "D:\\code\\C# 2\\Inventory.Application\\Inventory.Application.csproj",
+              "RelativeDocumentMoniker": "Inventory.Application\\Inventory.Application.csproj",
+              "ToolTip": "D:\\code\\C# 2\\Inventory.Application\\Inventory.Application.csproj",
+              "RelativeToolTip": "Inventory.Application\\Inventory.Application.csproj",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000758|",
+              "WhenOpened": "2025-11-11T16:43:02.805Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

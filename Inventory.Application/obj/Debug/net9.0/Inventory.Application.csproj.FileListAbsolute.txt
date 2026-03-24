@@ -1,0 +1,15 @@
+D:\code\C# 2\Inventory.Application\bin\Debug\net9.0\Inventory.Application.deps.json
+D:\code\C# 2\Inventory.Application\bin\Debug\net9.0\Inventory.Application.dll
+D:\code\C# 2\Inventory.Application\bin\Debug\net9.0\Inventory.Application.pdb
+D:\code\C# 2\Inventory.Application\bin\Debug\net9.0\Inventory.Domain.dll
+D:\code\C# 2\Inventory.Application\bin\Debug\net9.0\Inventory.Domain.pdb
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\Inventory.Application.csproj.AssemblyReference.cache
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\Inventory.Application.GeneratedMSBuildEditorConfig.editorconfig
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\Inventory.Application.AssemblyInfoInputs.cache
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\Inventory.Application.AssemblyInfo.cs
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\Inventory.Application.csproj.CoreCompileInputs.cache
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\Inventor.1DAC6D85.Up2Date
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\Inventory.Application.dll
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\refint\Inventory.Application.dll
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\Inventory.Application.pdb
+D:\code\C# 2\Inventory.Application\obj\Debug\net9.0\ref\Inventory.Application.dll

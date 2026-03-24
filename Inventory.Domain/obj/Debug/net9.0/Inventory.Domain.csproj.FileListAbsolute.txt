@@ -1,0 +1,11 @@
+D:\code\C# 2\Inventory.Domain\bin\Debug\net9.0\Inventory.Domain.deps.json
+D:\code\C# 2\Inventory.Domain\bin\Debug\net9.0\Inventory.Domain.dll
+D:\code\C# 2\Inventory.Domain\bin\Debug\net9.0\Inventory.Domain.pdb
+D:\code\C# 2\Inventory.Domain\obj\Debug\net9.0\Inventory.Domain.GeneratedMSBuildEditorConfig.editorconfig
+D:\code\C# 2\Inventory.Domain\obj\Debug\net9.0\Inventory.Domain.AssemblyInfoInputs.cache
+D:\code\C# 2\Inventory.Domain\obj\Debug\net9.0\Inventory.Domain.AssemblyInfo.cs
+D:\code\C# 2\Inventory.Domain\obj\Debug\net9.0\Inventory.Domain.csproj.CoreCompileInputs.cache
+D:\code\C# 2\Inventory.Domain\obj\Debug\net9.0\Inventory.Domain.dll
+D:\code\C# 2\Inventory.Domain\obj\Debug\net9.0\refint\Inventory.Domain.dll
+D:\code\C# 2\Inventory.Domain\obj\Debug\net9.0\Inventory.Domain.pdb
+D:\code\C# 2\Inventory.Domain\obj\Debug\net9.0\ref\Inventory.Domain.dll
